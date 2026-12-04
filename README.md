@@ -3,7 +3,7 @@
 A small Python command-line utility that calculates SHA-1 hashes and checks whether a file has changed since a baseline was recorded.
 
 ## Features
-- Calculates SHA-256 incrementally (works with larger files).
+- Calculates SHA-1 incrementally (works with larger files).
 - Saves a baseline in `baseline.json`.
 - Reports whether the monitored file is unchanged, modified, or missing.
 
