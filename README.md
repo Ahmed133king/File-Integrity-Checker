@@ -1,6 +1,6 @@
 # File Integrity Checker
 
-A small Python command-line utility that calculates SHA-256 hashes and checks whether a file has changed since a baseline was recorded.
+A small Python command-line utility that calculates SHA-1 hashes and checks whether a file has changed since a baseline was recorded.
 
 ## Features
 - Calculates SHA-256 incrementally (works with larger files).
